@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "529873034971",
+    "project_id": "pemrograman-web-397f8",
+    "storage_bucket": "pemrograman-web-397f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529873034971:android:88d06edfa24d384f5bb6fe",
+        "android_client_info": {
+          "package_name": "com.example.praktikum2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD14uuKOCb0hgDeaiXb9lCTP_AzsL0TJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
